@@ -1,0 +1,32 @@
+*{
+    /*bloco de reset*/
+    box-sizing: border-box;
+
+}
+body{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:aliceblue; /*cor em hexadecimal*/
+
+}
+header{
+    background-color:darkgray; /*cinza coco kkkk*/
+    color:aliceblue; /*branco em hexadecimal*/
+    text-align:center; /*centraliza o texto*/
+
+}
+nav a{ /*nav navigation a a, de link, vou trabalhar so no link*/
+    color:blue;
+    text-decoration: none; /*tirei toda a decoraçao do texto*/
+    padding: 4px;
+}
+.bloco{ /*declaraçao de class, a class procede de "." */
+    background-color:darkgray;
+    color:black;
+    border: 1px dotted #a3a3;
+    border-radius: 6px; 
+    padding: 16px;
+    margin-bottom: 16px;
+    border-top: 2px solid #d8d; /*borda superior solida*/
+
+}
